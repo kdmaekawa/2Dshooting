@@ -21,7 +21,7 @@ private:
 	//キーフラグ
 	bool m_keyFlg; 
 
-	int test = 0;
+	
 
 public:
 
