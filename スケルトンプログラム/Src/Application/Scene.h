@@ -19,7 +19,9 @@ private:
 	bool m_reStart = false;
 
 	//キーフラグ
-	bool m_keyFlg;
+	bool m_keyFlg; 
+
+	int test = 0;
 
 public:
 
